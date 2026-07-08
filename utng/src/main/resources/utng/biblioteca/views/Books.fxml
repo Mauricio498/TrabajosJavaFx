@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.layout.Priority?>
+<?import javafx.scene.layout.VBox?>
+
+
+<VBox xmlns="http://javafx.com/javafx/21"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:id="booksRoot"
+      spacing="20"
+      fillWidth="true"
+      styleClass="books-module"
+      fx:controller="utng.biblioteca.controllers.BooksController">
+
+    <padding>
+        <Insets top="30"
+                right="35"
+                bottom="30"
+                left="35"/>
+    </padding>
+
+    <fx:include source="../components/BookStats.fxml"/>
+
+    <Separator/>
+
+    <fx:include source="../components/BookToolbar.fxml"/>
+
+    <fx:include source="../components/BookTable.fxml"
+                VBox.vgrow="ALWAYS"/>
+
+</VBox>

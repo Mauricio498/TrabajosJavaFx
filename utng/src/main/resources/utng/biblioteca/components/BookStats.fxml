@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.geometry.Pos?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.FlowPane?>
+<?import javafx.scene.layout.VBox?>
+
+<FlowPane xmlns="http://javafx.com/javafx/21"
+          xmlns:fx="http://javafx.com/fxml/1"
+          fx:id="statsPane"
+          hgap="20"
+          vgap="20"
+          prefWrapLength="1200"
+          styleClass="stats-container"
+          fx:controller="utng.biblioteca.controllers.BookStatsController">
+
+    <VBox alignment="CENTER_LEFT"
+          spacing="8"
+          prefWidth="250"
+          prefHeight="120"
+          styleClass="stats-card">
+
+        <padding>
+            <Insets top="18"
+                    right="20"
+                    bottom="18"
+                    left="20"/>
+        </padding>
+
+        <!-- Ikonli:
+             FontAwesomeSolid.BOOK
+        -->
+
+        <Label text="📚"
+               styleClass="stats-icon"/>
+
+        <Label text="1,284"
+               fx:id="lblTotalBooks"
+               styleClass="stats-value"/>
+
+        <Label text="Libros registrados"
+               styleClass="stats-title"/>
+
+        <Label text="Catálogo disponible"
+               styleClass="stats-description"/>
+
+    </VBox>
+
+    <!-- ============================================================ -->
+    <!-- DISPONIBLES                                                  -->
+    <!-- ============================================================ -->
+
+    <VBox alignment="CENTER_LEFT"
+          spacing="8"
+          prefWidth="250"
+          prefHeight="120"
+          styleClass="stats-card">
+
+        <padding>
+            <Insets top="18"
+                    right="20"
+                    bottom="18"
+                    left="20"/>
+        </padding>
+
+        <!-- Ikonli:
+             FontAwesomeSolid.CHECK
+        -->
+
+        <Label text="✅"
+               styleClass="stats-icon"/>
+
+        <Label text="1,206"
+               fx:id="lblAvailableBooks"
+               styleClass="stats-value"/>
+
+        <Label text="Disponibles"
+               styleClass="stats-title"/>
+
+        <Label text="Listos para préstamo"
+               styleClass="stats-description"/>
+
+    </VBox>
+
+    <!-- ============================================================ -->
+    <!-- PRÉSTAMOS                                                    -->
+    <!-- ============================================================ -->
+
+    <VBox alignment="CENTER_LEFT"
+          spacing="8"
+          prefWidth="250"
+          prefHeight="120"
+          styleClass="stats-card">
+
+        <padding>
+            <Insets top="18"
+                    right="20"
+                    bottom="18"
+                    left="20"/>
+        </padding>
+
+        <!-- Ikonli:
+             FontAwesomeSolid.BOOK_OPEN
+        -->
+
+        <Label text="📖"
+               styleClass="stats-icon"/>
+
+        <Label text="74"
+               fx:id="lblLoanedBooks"
+               styleClass="stats-value"/>
+
+        <Label text="Prestados"
+               styleClass="stats-title"/>
+
+        <Label text="Actualmente activos"
+               styleClass="stats-description"/>
+
+    </VBox>
+
+    <!-- ============================================================ -->
+    <!-- RETRASADOS                                                   -->
+    <!-- ============================================================ -->
+
+    <VBox alignment="CENTER_LEFT"
+          spacing="8"
+          prefWidth="250"
+          prefHeight="120"
+          styleClass="stats-card">
+
+        <padding>
+            <Insets top="18"
+                    right="20"
+                    bottom="18"
+                    left="20"/>
+        </padding>
+
+        <!-- Ikonli:
+             FontAwesomeSolid.TRIANGLE_EXCLAMATION
+        -->
+
+        <Label text="⚠"
+               styleClass="stats-icon"/>
+
+        <Label text="5"
+               fx:id="lblOverdueBooks"
+               styleClass="stats-value"/>
+
+        <Label text="Retrasos"
+               styleClass="stats-title"/>
+
+        <Label text="Requieren seguimiento"
+               styleClass="stats-description"/>
+
+    </VBox>
+
+</FlowPane>
